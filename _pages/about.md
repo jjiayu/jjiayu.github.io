@@ -24,4 +24,4 @@ My name is Jiayi Wang. I am a Research Scientist at the [Beijing Institute for G
 
 My research focuses on **humanoid robot** and **multi-contact motion planning**, with applications including uneven terrain locomotion and loco-manipulation. I have published in several top-tier journals and conferences, including **T-RO**, **RAM**, **T-ASE**, **IROS**, **ICRA** and **Humanoids**.
 
-Please feel free to contact me if you would like to discuss about research, collaboration, and job opportunities.
+Please feel free to contact me if you would like to discuss about research and collaboration.
